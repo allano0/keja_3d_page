@@ -16,7 +16,7 @@ import {
 } from "react-icons/fa";
 
 export default function Home() {
-  const downloadUrl = "https://expo.dev/artifacts/eas/jkahetHCTEWkZNc6qHM95a.apk";
+  const downloadUrl = "https://expo.dev/artifacts/eas/aJ3aiDB8PL55kUXa791kcY.apk";
 
   return (
     <div className="min-h-screen bg-white dark:bg-zinc-950">
