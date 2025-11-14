@@ -248,7 +248,7 @@ export default function Home() {
             <p className="text-xs sm:text-sm text-zinc-500 dark:text-zinc-500 mt-5 sm:mt-6">
               Made by{" "}
               <span className="font-semibold text-zinc-700 dark:text-zinc-300">
-                Forouverse Solutions
+                <a href="https://forouverse.solutions" target="_blank" rel="noopener noreferrer">Forouverse Solutions</a> 
               </span>
           </p>
         </div>
