@@ -16,7 +16,7 @@ import {
 } from "react-icons/fa";
 
 export default function Home() {
-  const downloadUrl = "https://expo.dev/artifacts/eas/aJ3aiDB8PL55kUXa791kcY.apk";
+  const downloadUrl = "https://github.com/allano0/keja_3d_page/releases/download/v1.0.0/keja_3d.apk";
 
   return (
     <div className="min-h-screen bg-white dark:bg-zinc-950">
